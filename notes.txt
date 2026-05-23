@@ -1,0 +1,5 @@
+array is a special varible used to store muliple values in the single variable
+
+
+
+create the array of students, convert all the students into uppercase, get the 
